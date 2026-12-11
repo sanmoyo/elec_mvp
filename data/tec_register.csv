@@ -7,6 +7,7 @@ Abedare,UK POWER RESERVE LIMITED,Upperboat 132kV Substation,,10,0,10,,Built,Embe
 Aberarder Extension Wind Farm,Renewable Energy Systems Limited,Aberarder Extension Wind Farm 132/33kV Substation,,0,138,138,30/04/2031,Scoping,Direct Connection,SHET,Energy Storage System;Wind Onshore,a0l8e0000010wQ0AAI,PRO-002589,1
 Aberarder Wind Farm,ABERARDER WIND FARM LLP,Aberarder Wind Farm 132/33kV Substation,,0,49.99,49.99,31/08/2026,Consents Approved,Direct Connection,SHET,Wind Onshore,a0l4L0000005ilHQAQ,PRO-000368,
 Aberdeen Offshore Wind Farm,ABERDEEN OFFSHORE WIND FARM LIMITED,Aberdeen Bay 132kV Substation,,95.5,0,95.5,,Built,Direct Connection,SHET,Wind Offshore,a0l4L0000005itBQAQ,PRO-000002,
+Aberedw Energy Park Limited,ABEREDW ENERGY PARK LIMITED,Pont Abraham 33kV,,0,133,133,31/10/2026,Scoping,Embedded,NGET,Wind Onshore,a0l4L0000005iUHQAY,PRO-001564,
 Aberthaw (Tertiary),Aberthaw Green Limited,Aberthaw 275kV Substation,,0,57,57,31/10/2029,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ixjQAA,PRO-000376,1
 Aberthaw BESS,REWE 7 LIMITED,Aberthaw B 275/132kV Substation,,0,240,240,15/10/2037,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000000f65FAAQ,PRO-003954,1
 Aberthaw Energy,ABERTHAW ENERGY LIMITED,Aberthaw 275kV Substation,,0,249,249,30/10/2028,Scoping,Direct Connection,NGET,Energy Storage System,a0l4L0000005ietQAA,PRO-001697,1
@@ -159,7 +160,7 @@ Bendle Farm 2.0,SUPERNOVA POWER BESS HOLDINGS LIMITED,BENDLE FARM 2.0 132KV SUBS
 Bendsmoor BESS,Apatura Battery Ltd,Bendsmoor BESS 400Kv Substation,,0,500,500,30/06/2032,Scoping,Direct Connection,SPT,Energy Storage System,a0l8e0000011zPmAAI,PRO-003582,1
 Benthead Solar,BENTHEAD SOLAR LIMITED,Kilwinning 132/33kV,,0,63,63,03/04/2025,Consents Approved,Embedded,SPT,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iQPQAY,PRO-001881,2
 Berkswell (Tertiary),ENSO GREEN HOLDINGS P  LIMITED,Berkswell 275kV Substation,,0,57,57,30/05/2028,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iy3QAA,PRO-000516,
-Berkswell BESS,BERKSWELL ENERGY PARK LIMITED,Berkswell B 275kV Substation,,0,249.9,249.9,31/10/2033,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000000f4n0AAA,PRO-003868,1
+Berkswell BESS,BERKSWELL ENERGY PARK LIMITED,Berkswell B 275kV,,0,249.9,249.9,31/10/2033,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000000f4n0AAA,PRO-003868,1
 Berkswell Energy Storage,BERKSWELL BATTERY STORAGE LIMITED,Berkswell 275kV Substation,,0,200,200,31/10/2027,Under Construction/Commissioning,Direct Connection,NGET,Energy Storage System,a0l4L0000005ixbQAA,PRO-001788,2
 Bernicia Energy Park,BAYWA R.E. UK LIMITED,Stella West 400kV Substation,,0,350,350,30/10/2035,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e0000012hphAAA,PRO-004541,1
 Berry Burn Wind Farm,BERRY BURN WIND FARM LIMITED,Berry Burn GSP,,67,0,67,,Built,Embedded,SHET,Wind Onshore,a0l4L0000005iUxQAI,PRO-000033,
@@ -295,7 +296,6 @@ BrynGwyn Energy Park,BRYNGWYN ENERGY PARK LIMITED,Pont Abraham 33kV,,0,250,250,3
 BTGBBIK01 - BICKER FEN 400MW BESS,Field Bicker Fen Ltd,Trent Valley South Connection Node A 400k,,0,400,400,30/10/2039,Scoping,Direct Connection,NGET,Energy Storage System,a0lJ9000000PEB7IAO,PRO-005116,1
 Buchan 01 Offshore Wind Farm,BUCHAN OFFSHORE WIND LIMITED,Peterhead 400kV Substation,,0,960,960,31/10/2033,Scoping,Direct Connection,SHET,Wind Offshore,a0l4L0000005izLQAQ,PRO-001528,
 Buckland Marsh Solar Park,Arise Renewable Energy UK Limited,Botley West 400kV Substation,,0,280,280,31/10/2033,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000ewwxAAA,PRO-003695,
-Builth Wells,ABEREDW ENERGY PARK LIMITED,Pont Abraham 33kV,,0,133,133,31/10/2026,Scoping,Embedded,NGET,Wind Onshore,a0l4L0000005iUHQAY,PRO-001564,
 Bumpers Farm BESS phase 1,Harmony BF Ltd,Amersham Main 132kV Substation,,49.5,0,49.5,,Built,Embedded,NGET,Energy Storage System,a0l4L0000005iXcQAI,PRO-002103,
 Bumpers Farm BESS phase 2,Harmony BF Ltd,Amersham Main 132kV Substation,,49.5,0,49.5,,Built,Embedded,NGET,Energy Storage System,a0l4L0000005iXdQAI,PRO-002104,
 Buntington GEC,BUNTINGTON GREEN ENERGY CENTRE LTD,Cottered 400kV Substation,,0,850,850,01/07/2032,Awaiting Consents,Direct Connection,NGET,Demand;Energy Storage System;PV Array (Photo Voltaic/solar);Reactive Compensation,a0l8e0000010wOnAAI,PRO-002576,
@@ -527,7 +527,7 @@ Crystal Rig II Wind Farm,CRYSTAL RIG II LIMITED,Crystal Rig 132/33kV,,138,0,138,
 Crystal Rig III Wind Farm,CRYSTAL RIG III LIMITED,Crystal Rig 132/33kV,,13.8,0,13.8,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005ifVQAQ,PRO-001127,
 Crystal Rig IV Wind Farm,CRYSTAL RIG IV LIMITED,Crystal Rig 400kV substation,,48.2,0,48.2,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005ipMQAQ,PRO-000520,
 Culachy Wind Farm,FRED OLSEN RENEWABLES LIMITED,Fort Augustus 2 400kV,,0,115,115,31/10/2037,Scoping,Direct Connection,SHET,Energy Storage System;Wind Onshore,a0lJ9000000PEEsIAO,PRO-005184,1
-Culham Storage,CULHAM STORAGE LIMITED,Culham Jet 400kV Substation,,0,500,500,31/10/2029,Consents Approved,Direct Connection,NGET,Energy Storage System,a0l4L0000005iwLQAQ,PRO-001946,2
+Culham Storage,CULHAM STORAGE LIMITED,Culham Jet 400kV,,0,500,500,31/10/2029,Consents Approved,Direct Connection,NGET,Energy Storage System,a0l4L0000005iwLQAQ,PRO-001946,2
 Culligran (part of the Beauly Cascade),SSE GENERATION LIMITED,Culligran GSP,,19.1,0,19.1,,Built,Direct Connection,SHET,Hydro,a0l4L0000005imiQAA,PRO-000074,
 Cumberhead,CUMBERHEAD WIND ENERGY LIMITED,Cumberhead 33kV,,50,0,50,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005inlQAA,PRO-000114,
 Cumberhead West Wind Farm,CUMBERHEAD WEST WIND FARM LTD.,Cumberhead 33kV,,114,0,114,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005ix7QAA,PRO-000423,
@@ -705,7 +705,8 @@ Enderby Solar & BESS,GREENTECH PROJECTS HOLDING UK LIMITED,Derbyshire Connection
 Enderby Tertiary,CLUMP FARM SOLAR LIMITED,Enderby 400kV Substation,,0,57,57,31/08/2028,Consents Approved,Direct Connection,NGET,PV Array (Photo Voltaic/solar),a0l4L0000005izzQAA,PRO-000430,2
 Energy Isles,ENERGY ISLES SHETLAND LIMITED,Energy Isles 132kV Substation,,0,120.3,120.3,30/10/2032,Consents Approved,Direct Connection,SHET,Wind Onshore,a0l4L0000005imtQAA,PRO-000447,
 Enfield,Uniper UK Limited,Brimsdown 132kV Substation,,442,0,442,,Built,Direct Connection,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005ioSQAQ,PRO-000147,
-Enoch Hill,RWE Renewables UK Onshore Wind Limited,Enoch Hill 132/33kV Substation,,69,0,69,,Built,Direct Connection,SPT,Energy Storage System;Wind Onshore,a0l4L0000005iomQAA,PRO-000152,2
+Enoch Hill,RWE Renewables UK Onshore Wind Limited,Enoch Hill 132/33kV Substation,1,69,0,69,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005iomQAA,PRO-000152-1,2
+Enoch Hill,RWE Renewables UK Onshore Wind Limited,Enoch Hill 132/33kV Substation,2,0,0,69,10/03/2026,Consents Approved,Direct Connection,SPT,Energy Storage System,a0l4L0000005iomQAA,PRO-000152-2,1
 Enoch Hill 2 Wind Farm,RWE Renewables UK Onshore Wind Limited,Enoch Hill 2 Wind Farm 33kV Substation,,0,10,10,30/04/2027,Awaiting Consents,Direct Connection,SPT,Energy Storage System;Wind Onshore,a0l4L0000005indQAA,PRO-000478,1
 EPL Hampshire,EPL NEWCO7 LIMITED,Nursling 400kV Substation,,0,480,480,31/10/2037,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e0000012hp8AAA,PRO-004533,1
 EPL Somerset,EPL NEWCO8 LIMITED,West Country Connection Node E 400kV Substation,,0,480,480,31/10/2037,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000f4yAAAQ,PRO-003905,1
@@ -909,7 +910,8 @@ Green Frog at Lester Way,VIRIDIS 178 LIMITED,Cowley GSP,,12,0,12,,Built,Embedded
 Green Hydrogen Solar Farm,GREEN HYDROGEN SOLAR FARM LIMITED,Sealand 400kV Substation,,0,500,500,30/11/2037,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000ew37AAA,PRO-003652,1
 Green Volt Offshore Windfarm,Green Volt Offshore Windfarm Ltd,New Deer 400kV,1,0,300,300,31/03/2029,Scoping,Direct Connection,SHET,Demand;Wind Offshore,a0l4L0000005idDQAQ,PRO-001469-1,
 Green Volt Offshore Windfarm,Green Volt Offshore Windfarm Ltd,New Deer 400kV,2,0,260,560,31/10/2033,Scoping,Direct Connection,SHET,Demand;Wind Offshore,a0l4L0000005idDQAQ,PRO-001469-2,
-Greenburn Mixed Technology,REG GREENBURN LIMITED,Greenburn Mixed Technology 132kV Substation,,0,63,63,30/06/2028,Consents Approved,Direct Connection,SPT,Wind Onshore,a0l4L0000005ibVQAQ,PRO-001006,2
+Greenburn Mixed Technology,REG GREENBURN LIMITED,Greenburn Mixed Technology 132kV Substation,1,0,63,63,30/06/2028,Consents Approved,Direct Connection,SPT,Wind Onshore,a0l4L0000005ibVQAQ,PRO-001006-1,2
+Greenburn Mixed Technology,REG GREENBURN LIMITED,Greenburn Mixed Technology 132kV Substation,2,0,0,63,30/06/2028,Consents Approved,Direct Connection,SPT,Energy Storage System,a0l4L0000005ibVQAQ,PRO-001006-2,1
 Greenburn Wind & BESS,HM GB (WIND) LTD,Coupar Angus 2 GSP,,0,49.9,49.9,31/10/2031,Scoping,Embedded,SHET,Energy Storage System;Wind Onshore,a0l8e0000012gLdAAI,PRO-004407,
 Greengage Farm,Renewable Energy Systems Limited,Biggleswade 400kV Substation,,0,500,500,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e0000012jPcAAI,PRO-004675,1
 Greengairs East Wind Farm,GREENGAIRS EAST WIND FARM LIMITED,Cumbernauld 132/33kV,,42.64,0,42.64,,Built,Embedded,SPT,Wind Onshore,a0l4L0000005iXfQAI,PRO-000880,
@@ -1019,7 +1021,7 @@ Hollandmey Renewable Energy Development,ScottishPower Renewables (UK) Limited,Ho
 Holmston Farm Battery Energy Storage System,Field Holmston Ltd,Ayr 275/33kV,,49.9,0,49.9,,Built,Embedded,SPT,Energy Storage System,a0l4L0000005iXiQAI,PRO-002359,2
 Hookers Farm BESS,Ancleggan Limited,Bolney 132kV Substation,,0,250,250,31/10/2031,Consents Approved,Embedded,NGET,Energy Storage System,a0l4L0000005iXEQAY,PRO-002308,
 Hoolan Hills Renewable Energy Park,RIDGE CLEAN ENERGY LTD,Holm Hill 132kV Substation,,0,66,66,31/10/2037,Scoping,Direct Connection,SPT,Wind Onshore,a0lJ9000000PNpTIAW,PRO-006001,1
-Hope Battery Storage,IBV BRINKBURN ENERGY PARK LIMITED,Blyth 400kV Substation,,0,400,400,31/10/2036,Scoping,Direct Connection,NGET,Energy Storage System,a0l4L0000005j8QQAQ,PRO-002520,1
+Hope Battery Storage,WANSBECK REGENERATION LIMITED,Blyth 400kV Substation,,0,400,400,31/10/2036,Scoping,Direct Connection,NGET,Energy Storage System,a0l4L0000005j8QQAQ,PRO-002520,1
 Hopsrig Wind Farm,HOPSRIG WIND FARM LIMITED,Hopsrig Collector Substation,,0,48,48,31/10/2027,Consents Approved,Direct Connection,SPT,Wind Onshore,a0l4L0000005isfQAA,PRO-000318,2
 Hornsea Power Station 1A,HORNSEA 1 LIMITED,Hornsea Platform 1A Offshore Substation,,400,0,400,,Built,Direct Connection,NGET,Wind Offshore,a0l4L0000005isUQAQ,PRO-000315,
 Hornsea Power Station 1B,HORNSEA 1 LIMITED,Hornsea Platform 1B Offshore Substation,,400,0,400,,Built,Direct Connection,NGET,Wind Offshore,a0l4L0000005ispQAA,PRO-000331,
@@ -1063,7 +1065,7 @@ Inchbean  Energy Park,BROCKWELL STORAGE & SOLAR LIMITED,Kilmarnock Town 275/33kV
 Indaver Rivenhall IWMF,INDAVER RIVENHALL LIMITED,Braintree GSP,,55,0,55,,Built,Embedded,NGET,Waste,a0lJ9000000PWqaIAG,PRO-006457,
 Indian Queens,GRIDMOVE LTD,Indian Queens 400kV Substation,,0,437,437,31/10/2031,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ix9QAA,PRO-001676,1
 Indian Queens,INDIAN QUEENS POWER LIMITED,Indian Queens 400kV Substation,,140,0,140,,Built,Direct Connection,NGET,OCGT (Open Cycle Gas Turbine),a0l4L0000005iZDQAY,PRO-001372,
-Indian Queens,PIVOTED POWER LLP,Indian Queens 400kV Substation,,0,47.5,47.5,30/07/2024,Consents Approved,Direct Connection,NGET,Energy Storage System,a0l4L0000005iqfQAA,PRO-000225,
+Indian Queens,PIVOTED POWER LLP,Indian Queens 400/33 kV Substation,,0,47.5,47.5,31/03/2027,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iqfQAA,PRO-000225,2
 Indian Queens Energy Centre,IQ ENERGY CENTRE LIMITED,Indian Queens 400kV Substation,,0,47.5,47.5,30/05/2027,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iZCQAY,PRO-001371,2
 Innerwick BESS,Innerwick Storage Ltd,Braxbess 400/132kV Collector Substation,,0,170,170,31/07/2028,Scoping,Direct Connection,SPT,Energy Storage System,a0l8e0000010wlyAAA,PRO-002828,
 INTOG 2,CERULEAN WINDS LIMITED,Near Branxton 400kV Substation,,0,1400,1400,30/06/2032,Scoping,Direct Connection,SPT,Wind Offshore,a0l8e0000012hnbAAA,PRO-004514,
@@ -1102,8 +1104,8 @@ Keadby South Power Station,Keadby Generation Limited,Keadby 400kV Substation,,75
 Kearsley,PIVOTED POWER LLP,Kearsley 275kV Substation,,0,49.9,49.9,31/10/2028,Awaiting Consents,Direct Connection,NGET,Demand;Energy Storage System,a0l4L0000005iudQAA,PRO-001064,1
 Kearsley North Green Energy Centre,Kearsley North Green NG Limited,Kearsley 275kV Substation,,0,400,400,31/10/2028,Scoping,Direct Connection,NGET,Demand;Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iyfQAA,PRO-001793,
 Kedrum Solar Farm,Rosside Energy Limited,Blackhillock 275kV Substation,,0,150,150,30/05/2030,Awaiting Consents,Direct Connection,SHET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000TPc0AAG,PRO-003444,
-Keith 132 Greener Grid Park,KEITH STORAGE SOLUTIONS LIMITED,Keith 132kV Substation,1,0,0,0,,Built,Direct Connection,SHET,Energy Storage System;Reactive Compensation,a0l4L0000005ifTQAQ,PRO-001129-1,
-Keith 132 Greener Grid Park,KEITH STORAGE SOLUTIONS LIMITED,Keith 132kV Substation,2,0,48,48,01/04/2029,Under Construction/Commissioning,Direct Connection,SHET,Energy Storage System;Reactive Compensation,a0l4L0000005ifTQAQ,PRO-001129-2,2
+Keith 132 Greener Grid Park,KEITH STORAGE SOLUTIONS LIMITED,Keith 132kV Substation,1,0,0,0,,Built,Direct Connection,SHET,Reactive Compensation,a0l4L0000005ifTQAQ,PRO-001129-1,
+Keith 132 Greener Grid Park,KEITH STORAGE SOLUTIONS LIMITED,Keith 132kV Substation,2,0,48,48,01/04/2029,Under Construction/Commissioning,Direct Connection,SHET,Energy Storage System,a0l4L0000005ifTQAQ,PRO-001129-2,2
 Keith Battery Storage,Field Keith Ltd,Keith 1 132/33kV GSP Substation,,0,39,39,31/10/2026,Consents Approved,Embedded,SHET,Energy Storage System,a0l4L0000005iU5QAI,PRO-001742,2
 Keith BESS Station,IBV COACHFORD ENERGY PARK LTD,Blackhillock substation,,0,400,400,31/10/2033,Scoping,Direct Connection,SHET,Energy Storage System,a0l8e0000011z3KAAQ,PRO-003565,1
 Keith Hill Wind Farm,DIAMOND WIND LIMITED,Keith Hill 33kV,,4.5,0,4.5,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005irFQAQ,PRO-000251,
@@ -1185,7 +1187,7 @@ Lacey's Farm BESS,Bluestone Energy Ltd,South Anglia Connection Node C 400kV Subs
 Lackenby PV & BESS Station,IB VOGT UK LTD,Teeside Connection Node A 400kV Substation,,0,240,240,31/10/2033,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e0000011yrKAAQ,PRO-003551,1
 Ladyfield Renewable Energy Park,Ladyfield Renewable Energy Park Ltd,Creag Dhubh 275/132/33kV,,0,68,68,31/10/2029,Scoping,Direct Connection,SHET,Energy Storage System,a0l4L0000005ia0QAA,PRO-002002,
 Lagrae Battery Storage,LAGRAE BATTERY STORAGE LIMITED,Glenmuckloch 132kV Substation,,0,400,400,31/10/2036,Scoping,Direct Connection,SPT,Energy Storage System,a0l8e000001HrhiAAC,PRO-004214,1
-Lairdmannoch Energy Park,LAIRDMANNOCH ENERGY PARK LIMITED,Lairdmannoch Energy Park 132kV substation,,0,100,100,28/06/2030,Awaiting Consents,Direct Connection,SPT,Energy Storage System;PV Array (Photo Voltaic/solar);Wind Onshore,a0l8e000000eytlAAA,PRO-003781,
+Lairdmannoch Energy Park,LAIRDMANNOCH ENERGY PARK LIMITED,Lairdmannoch Energy Park 132kV substation,,0,100,100,28/06/2030,Awaiting Consents,Direct Connection,SPT,Energy Storage System;PV Array (Photo Voltaic/solar);Wind Onshore,a0l8e000000eytlAAA,PRO-003781,1
 Lairg II Wind Farm,LAIRG II LLP,Lairg GSP,,0,50,50,16/07/2027,Consents Approved,Direct Connection,SHET,Wind Onshore,a0l4L0000005ibkQAA,PRO-001434,2
 Lakeside Energy Drax,LAKESIDE ENERGY STORAGE LIMITED,Drax 132kV Substation,,99.9,0,99.9,,Built,Direct Connection,NGET,Energy Storage System,a0l4L0000005ifzQAA,PRO-001522,
 Laleham,Juniper Energy Limited,Laleham 132kV Substation,1,0,49.9,49.9,30/05/2028,Scoping,Direct Connection,NGET,Demand;Energy Storage System,a0l4L0000005iueQAA,PRO-001063-1,1
@@ -1336,8 +1338,8 @@ Maentwrog,NUCLEAR DECOMMISSIONING AUTHORITY,Maentwrog GSP,,30,0,30,,Built,Embedd
 Maesnant Energy Park,Maesnant Energy Park Limited,Chirk GSP,,0,150,150,01/11/2033,Scoping,Embedded,NGET,Wind Onshore,a0l4L0000005iRZQAY,PRO-001919,1
 Magwind,MAGNORA OFFSHORE WIND N3 LIMITED,Arnish Lewis Hub 400kV Substation,,0,495,495,31/10/2033,Scoping,Direct Connection,SHET,Wind Offshore,a0l4L0000005iisQAA,PRO-001766,
 MALTBY DEV.,Firma Vogt Solar Ltd,Thurcroft 275kV Substation,,0,400,400,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e0000010xRuAAI,PRO-003064,1
-Mannington,BAYWA R.E. UK LIMITED,Mannington 400kV Substation,,0,47.5,47.5,28/04/2028,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ibaQAA,PRO-001092,
 Mannington,PIVOTED POWER LLP,Mannington 400kV Substation,,0,47.5,47.5,30/11/2025,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ibbQAA,PRO-001091,
+Mannington,Woodlands Mannington Solar Limited,Mannington 400kV Substation,,0,47.5,47.5,28/04/2028,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ibaQAA,PRO-001092,
 Mannington Tertiary,MANNINGTON ENERGY CENTRE LIMITED,Mannington 400kV Substation,,0,47.5,47.5,30/10/2025,Consents Approved,Direct Connection,NGET,Energy Storage System,a0l4L0000005izWQAQ,PRO-000464,
 Manor Farm,QAIR RENEWABLES UK LIMITED,East Anglia Connection Node E 400kV Substation,,0,500,500,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000001HxaxAAC,PRO-004269,1
 Manor Farm Solar Park,CSE42 LIMITED,Fawley GSP,,0,150,150,24/10/2036,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005il5QAA,PRO-002337,1
@@ -1392,7 +1394,7 @@ Middle Muir Wind Farm,OnPath Energy Limited (MIDDLE MUIR WIND FARM) LIMITED,Midd
 Middleshaw BESS,Harmony MS Limited,Lancashire Connection Node B 400kV Substation,,0,200,200,30/10/2037,Consents Approved,Direct Connection,NGET,Energy Storage System,a0l8e0000012hnlAAA,PRO-004516,
 Middleton BESS,Middleton Energy Storage Limited,Middleton 400KV,,0,200,200,31/05/2029,Under Construction/Commissioning,Direct Connection,NGET,Energy Storage System,a0l4L0000005j1YQAQ,PRO-002305,2
 Middleton Farm BESS,Bluestone Energy Ltd,MIDDLETON FARM 400kV,,0,937,937,25/10/2033,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000001HpUdAAK,PRO-004120,1
-Middleton Farm Solar,Bluestone Middleton Farm 1 Ltd,Elderslie 132/33kV,,0,38.7,38.7,28/06/2028,Scoping,Embedded,SPT,PV Array (Photo Voltaic/solar),a0l8e000000f6JtAAI,PRO-003977,
+Middleton Farm Solar,Bluestone Middleton Farm 1 Ltd,Elderslie GSP,,0,38.7,38.7,28/06/2028,Scoping,Embedded,SPT,PV Array (Photo Voltaic/solar),a0l8e000000f6JtAAI,PRO-003977,
 Middlewich BEGA,CONRAD (MIDDLEWICH) LIMITED,Carrington GSP (SP Manweb),,20,0,20,,Built,Embedded,NGET,Gas Reciprocating,a0l4L0000005iPhQAI,PRO-000849,
 Middlewick Wind,DENGIE MARSHES WIND FARM LIMITED,Rayleigh Main GSP,,0,120,120,31/10/2034,Scoping,Embedded,NGET,Wind Onshore,a0lJ9000000blmSIAQ,PRO-004940,
 Mill Hey_Capenhurst BESS,FIRSTWAY SOLAR LTD,Capenhurst GSP,,0,199.6,199.6,30/10/2037,Scoping,Embedded,NGET,Energy Storage System,a0l8e0000012jL0AAI,PRO-004669,
@@ -1526,7 +1528,8 @@ Norfolk001,EPL NEWCO1 LIMITED,Walpole 400kV Substation,,0,860,860,30/11/2031,Sco
 Norrington Gate,ADV 004 LIMITED,Melksham B 132KV Substation,,0,150,150,15/09/2037,Consents Approved,Embedded,NGET,Energy Storage System,a0l4L0000005iMFQAY,PRO-002329,
 North Falls Offshore Wind Farm,NORTH FALLS OFFSHORE WIND FARM LIMITED,North Falls Offshore Platform Substation,,0,1000,1000,31/10/2030,Scoping,Direct Connection,NGET,Wind Offshore,a0l4L0000005izVQAQ,PRO-000451,
 North Killingholme Power Project,Uniper UK Limited,Killingholme 400kV Substation,,0,540,540,30/09/2030,Consents Approved,Direct Connection,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005iaKQAQ,PRO-001038,
-North Kyle New Cumnock,NORTH KYLE WIND FARM LIMITED,North Kyle 132/33kV substation,,212,0,212,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005inuQAA,PRO-000474,2
+North Kyle New Cumnock,NORTH KYLE WIND FARM LIMITED,North Kyle 132/33kV substation,1,212,0,212,,Built,Direct Connection,SPT,Wind Onshore,a0l4L0000005inuQAA,PRO-000474-1,2
+North Kyle New Cumnock,NORTH KYLE WIND FARM LIMITED,North Kyle 132/33kV substation,2,0,0,212,31/07/2026,Consents Approved,Direct Connection,SPT,Energy Storage System,a0l4L0000005inuQAA,PRO-000474-2,1
 North Lanrigg Battery Storage,North Lanrigg Battery Storage Ltd,North Lanrigg Substation,,0,200,200,30/10/2028,Scoping,Direct Connection,SPT,Demand;Energy Storage System,a0l8e0000010wXzAAI,PRO-002671,
 North Lowther Energy Initiative,Glensalloch Wind Farm Limited,NLEI Windfarm 132/33kV substation,,0,151.2,151.2,30/04/2031,Scoping,Direct Connection,SPT,Wind Onshore,a0l4L0000005it0QAA,PRO-000344,1
 North Ray Solar Farm 2,NORTH RAY SOLAR FARM 2 LTD,Grimsby West GSP,,0,180,180,30/10/2035,Scoping,Embedded,NGET,PV Array (Photo Voltaic/solar),a0l8e0000012hmTAAQ,PRO-004502,1
@@ -1540,7 +1543,7 @@ Norton Solar Farm,RWE Renewables UK Solar and Storage Limited,Norton GSP,,0,180,
 Norwich,PIVOTED POWER LLP,Norwich Main 400kV Substation,,0,57,57,18/12/2025,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iclQAA,PRO-001077,
 Norwich 100MW BESS,FLEXION ENERGY SPV 2 LTD,Norwich Main 132kV,,0,99.9,99.9,31/10/2031,Scoping,Embedded,NGET,Energy Storage System,a0l4L0000005iXNQAY,PRO-002126,
 Norwich 2,EDF ENERGY RENEWABLES LIMITED,Norwich Main 400kV Substation,,0,28,28,30/06/2033,Scoping,Direct Connection,NGET,PV Array (Photo Voltaic/solar);Wind Onshore,a0l4L0000005itQQAQ,PRO-002408,1
-Norwich Green Energy Centre,Norwich NG Limited,Norwich Main 400kW Substation,,0,400,400,30/04/2031,Awaiting Consents,Direct Connection,NGET,Demand;Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iixQAA,PRO-001771,
+Norwich Green Energy Centre,Hall Farm Solar Bess Limited,Norwich Main 400kW Substation,,0,400,400,30/04/2031,Awaiting Consents,Direct Connection,NGET,Demand;Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005iixQAA,PRO-001771,
 Norwich Main BESS,TASWAY ENERGY PARK LIMITED,North Anglia Connection Node A 400kV,1,0,249.9,249.9,31/10/2032,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000f4xHAAQ,PRO-003894-1,1
 Norwich Main BESS,TASWAY ENERGY PARK LIMITED,North Anglia Connection Node A 400kV,2,0,700,949.9,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000f4xHAAQ,PRO-003894-2,1
 Norwich Yare,ASHGREEN ENERGYFARM LIMITED,Norwich Main 400kV Substation,,0,49.5,49.5,24/04/2027,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005icmQAA,PRO-001076,2
@@ -1713,7 +1716,7 @@ Rayleigh 2 Tertiary,ENSO GREEN HOLDINGS J LIMITED,Rayleigh Main 400kV Substation
 Rayleigh GP3,ENSO GREEN HOLDINGS J LIMITED,Rayleigh Main 400kV Substation,,0,30,30,30/10/2034,Scoping,Direct Connection,NGET,Energy Storage System,a0lJ9000000PDzbIAG,PRO-005113,
 Recell at Penrhos (BEGA),Recell Energy Bloom Developments Limited,Penrhos GSP,1,0,150,150,30/10/2025,Scoping,Embedded,NGET,Biomass,a0l4L0000005iWNQAY,PRO-000330-1,1
 Recell at Penrhos (BEGA),Recell Energy Bloom Developments Limited,Penrhos GSP,2,0,60,210,31/10/2027,Scoping,Embedded,NGET,Biomass,a0l4L0000005iWNQAY,PRO-000330-2,1
-Red House Farm - Friston 400kV 249MW connection,CAMBRIDGE POWER LIMITED,South Anglia Connection Node E 400kV Substation,,0,249,249,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000000ez2cAAA,PRO-003787,
+Red House Farm - Friston 400kV 249MW connection,CAMBRIDGE POWER LIMITED,South Anglia Connection Node E 400kV Substation,,0,249,249,31/10/2034,Scoping,Direct Connection,NGET,Energy Storage System,a0l8e000000ez2cAAA,PRO-003787,1
 Red Moss Farm,QAIR RENEWABLES UK LIMITED,Red Moss Farm 132kV,,0,300,300,30/05/2031,Scoping,Direct Connection,SPT,Energy Storage System,a0l8e0000010wSfAAI,PRO-002613,1
 Redditch,CINERGY GLOBAL POWER (UK) LIMITED,Feckenham GSP,,29,0,29,,Built,Embedded,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005iViQAI,PRO-000198,
 Redfield Road A,VIRIDIS 178 LIMITED,Ratcliffe GSP,,20.88,0,20.88,,Built,Embedded,NGET,CHP (Combined Heat and Power),a0l4L0000005iVgQAI,PRO-000196,
@@ -1802,7 +1805,7 @@ Sellindge Grid Stability Services,SELLINDGE GRID SERVICES LIMITED,Sellindge 400k
 Sellindge West,Sellindge West 10 Renewables Limited,East Kent connection node A 400kV Substation,,0,1000,1000,31/10/2033,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l8e000000TPR5AAO,PRO-003412,1
 Severn Power,SEVERN POWER LIMITED,Uskmouth 275kV Substation,,850,0,850,,Built,Direct Connection,NGET,CCGT (Combined Cycle Gas Turbine);Demand,a0l4L0000005iq4QAA,PRO-000205,
 Severn Road Avonmouth,FPC ELECTRIC LAND LIMITED,Seabank GSP,,0,135,135,31/10/2038,Scoping,Embedded,NGET,Energy Storage System;Gas Reciprocating,a0l8e000001HxRIAA0,PRO-004255,
-Sevington,UK POWER RESERVE LIMITED,Sellindge 132kV Substation,,10,0,10,,Built,Embedded,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005iW2QAI,PRO-000264,
+Sevington,UK POWER RESERVE LIMITED,Sellindge 132kV,,10,0,10,,Built,Embedded,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005iW2QAI,PRO-000264,
 Shaftesbury Energy Park,TAGENERGY DEVELOPMENT UK LIMITED,Shaftesbury 132kV Substation,,0,99.9,99.9,06/12/2036,Consents Approved,Embedded,NGET,Energy Storage System,a0l4L0000005iY3QAI,PRO-002167,
 Shaw Lane BESS,SHAW LANE BESS LIMITED,Leeds North Connection Node E 132KV Substation,,0,230,230,30/10/2035,Scoping,Embedded,NGET,Energy Storage System,a0l8e0000012gc3AAA,PRO-004439,1
 SHBEC,TTEP SHB LTD,South Humber Bank 400kV Substation,,0,83,83,01/07/2029,Consents Approved,Direct Connection,NGET,Waste,a0l4L0000005itJQAQ,PRO-001096,
@@ -1829,7 +1832,7 @@ Sleat Hybrid,GALILEO 13 LIMITED,Broadford GSP,,0,100,100,31/10/2034,Scoping,Dire
 Slickly Wind Farm,Slickly Wind Farm Limited,Slickly Wind Farm 132kV,,0,114,114,12/12/2029,Consents Approved,Direct Connection,SHET,Energy Storage System;Wind Onshore,a0l4L0000005ifvQAA,PRO-001517,
 Sloy G1 and G4,SSE GENERATION LIMITED,Sloy GSP,,72.5,0,72.5,,Built,Embedded,SHET,Hydro,a0l4L0000005iVbQAI,PRO-000181,
 Sloy G2 and G3,SSE GENERATION LIMITED,Sloy GSP,,80,0,80,,Built,Direct Connection,SHET,Hydro,a0l4L0000005ipTQAQ,PRO-000182,
-Smeaton BESS,KONA ASSET 3 LIMITED,Smeaton 400kV,,0,228,228,31/07/2028,Consents Approved,Direct Connection,SPT,Energy Storage System,a0l8e0000010wUMAAY,PRO-002635,2
+Smeaton BESS,SMEATON BESS LIMITED,Smeaton 400kV,,0,228,228,31/07/2028,Consents Approved,Direct Connection,SPT,Energy Storage System,a0l8e0000010wUMAAY,PRO-002635,2
 Sofia Offshore Wind Farm,SOFIA OFFSHORE WIND FARM LIMITED,Lackenby 400kV Substation,,1320,0,1320,,Built,Direct Connection,NGET,Wind Offshore,a0l4L0000005imVQAQ,PRO-000404,
 Solomons Farm BESS,Solomons BESS Ltd,North Kent Connection Node B 132kV Substation,,0,240,240,31/10/2033,Scoping,Embedded,NGET,Energy Storage System,a0l8e000000TPBQAA4,PRO-003181,1
 Solutia,UK POWER RESERVE LIMITED,Uskmouth 132kV Substation,,10,0,10,,Built,Embedded,NGET,CCGT (Combined Cycle Gas Turbine),a0l4L0000005izhQAA,PRO-000265,
@@ -2052,7 +2055,7 @@ Walney I Offshore Wind Farm,WALNEY (UK) OFFSHORE WINDFARMS LIMITED,Walney 1 33/1
 Walney II Offshore Wind Farm,WALNEY (UK) OFFSHORE WINDFARMS LIMITED,Walney 2 33/132kV Substation,,182,0,182,,Built,Direct Connection,OFTO,Wind Offshore,a0l4L0000005iqHQAQ,PRO-000222,
 Walpole,HOLLYGREEN ENERGYFARM LIMITED,Walpole 400kV substations,1,49.9,0,49.9,,Built,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ifgQAA,PRO-001114-1,
 Walpole,HOLLYGREEN ENERGYFARM LIMITED,Walpole 400kV substations,2,0,7.1,57,30/10/2030,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ifgQAA,PRO-001114-2,
-Walpole 1 (Tertiary),WALPOLE GREEN LIMITED,Walpole 400kV Substation,,0,57,57,01/08/2025,Scoping,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ipkQAA,PRO-000556,
+Walpole 1 (Tertiary),WALPOLE GREEN LIMITED,Walpole 400kV Substation,,0,57,57,31/08/2027,Under Construction/Commissioning,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ipkQAA,PRO-000556,2
 Walpole 2 (tertiary),ENSO GREEN HOLDINGS R LIMITED,Walpole 132kV Substation,,0,100,100,31/10/2027,Consents Approved,Direct Connection,NGET,Energy Storage System;PV Array (Photo Voltaic/solar),a0l4L0000005ioVQAQ,PRO-000505,
 Walpole Flexible Generation,FLEXIBLE GENERATION 1 LTD,Walpole 400kV Substation,,0,2000,2000,30/06/2033,Scoping,Direct Connection,NGET,CCGT (Combined Cycle Gas Turbine);Energy Storage System,a0l4L0000005ikmQAA,PRO-002440,
 Walpole Grid Services Facility,Conrad (Walpole) Limited,Walpole 400kV Substation,,0,0,0,13/07/2026,Consents Approved,Direct Connection,NGET,Reactive Compensation,a0l8e000000exSnAAI,PRO-003728,
